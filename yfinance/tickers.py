@@ -97,3 +97,5 @@ class Tickers:
         self.ws = WebSocket(verbose=verbose)
         self.ws.subscribe(self.symbols)
         self.ws.listen(self._message_handler)
+
+# updated 2021-06-11T16:59:47
