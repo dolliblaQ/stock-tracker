@@ -239,3 +239,5 @@ class Holders:
             }
         ).convert_dtypes()
         self._insider_purchases = df
+
+# updated 2022-03-30T05:42:52
