@@ -334,3 +334,5 @@ class FundsData:
                 self._parse_raw_values(_fund_operations_cat.get("totalNetAssets", pd.NA))
             ]
         }).set_index("Attributes")
+
+# updated 2022-05-29T10:24:53
