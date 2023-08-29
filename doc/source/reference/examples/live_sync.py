@@ -17,3 +17,5 @@ with yf.WebSocket() as ws:
 ws = yf.WebSocket()
 ws.subscribe(["AAPL", "BTC-USD"])
 ws.listen(message_handler)
+
+# updated 2023-08-29T14:25:36
