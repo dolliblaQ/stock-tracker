@@ -348,3 +348,5 @@ class WebSocket(BaseWebSocket):
 
     def __exit__(self, exc_type, exc_value, traceback):
         self.close()
+
+# updated 2024-07-06T12:34:22
