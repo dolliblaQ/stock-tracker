@@ -23,3 +23,5 @@ software.sector_name
 software.top_performing_companies
 software.top_growth_companies
 
+
+# updated 2024-07-29T16:27:38
